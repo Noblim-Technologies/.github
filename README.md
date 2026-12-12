@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-active%20development-blue" alt="Status" />
-  <img src="https://img.shields.io/badge/company-microempresa-informational" alt="Microempresa" />
+  <img src="https://img.shields.io/badge/company-microenterprise-informational" alt="Microempresa" />
   <img src="https://img.shields.io/badge/language-Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/platform-JVM%20%7C%20Android-3DDC84?logo=android&logoColor=white" alt="JVM and Android" />
   <img src="https://img.shields.io/badge/license-TBD-lightgrey" alt="License" />
