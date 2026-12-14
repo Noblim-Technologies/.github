@@ -67,6 +67,13 @@ We use a simple flow:
 
 Issues and discussions are welcome. For anything commercial or partnership-related, open an issue with the label `business`.
 
+## Access our site!
+[![Acessar Noblim](https://img.shields.io/badge/ACESSAR-NOBLIM-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noblim-platform.onrender.com/)
+
+## 🌐 Aplicação oficial
+
+[Noblim Technologies — Acessar plataforma](https://noblim-platform.onrender.com/)
+
 ## Contact
 
 - Email: [noblimtechnologies@proton.me](mailto:noblimtechnologies@proton.me)
